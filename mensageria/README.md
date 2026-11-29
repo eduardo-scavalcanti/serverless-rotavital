@@ -158,5 +158,3 @@ No síncrono, o hospital chama o serviço de guias e espera a resposta na hora. 
 | Ferramenta | Finalidade | Como validei |
 |---|---|---|
 | Claude (Anthropic) | Entender o funcionamento da fila (visibility timeout, entrega pelo menos uma vez, DLQ); adaptar os scripts do enunciado (horário nas linhas e variável `FILA`); escrever o `criar_fila_dlq.py`; revisar o README e as respostas | Rodei todos os passos no meu computador com o ElasticMQ e conferi cada saída nos prints. As respostas foram revisadas por mim e comparadas com o que observei e com a documentação do SQS sobre visibility timeout, filas padrão e DLQ. |
-
-Uso permitido com declaração (PO-CESAR-021). Sei explicar o código e o comportamento observado.
