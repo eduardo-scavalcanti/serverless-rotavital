@@ -13,6 +13,10 @@ Com o exercício observei quatro comportamentos da fila:
 
 Também configurei uma **DLQ** (opcional).
 
+## Vídeo
+
+Demonstração (até 3 minutos): [youtu.be/Hm4iUrrs3J0](https://youtu.be/Hm4iUrrs3J0). Mostra a fila no ar, os dois consumidores dividindo as mensagens, a mensagem inválida voltando após o visibility timeout e a DLQ.
+
 ## Caminho escolhido
 
 **Caminho A: ElasticMQ local**, com Docker Desktop no Windows 11 e comandos rodados no Git Bash. Não usei conta na AWS.
