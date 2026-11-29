@@ -3,6 +3,8 @@
 Atividade individual 1 (Serverless) · Infraestrutura de Software · ADS · CESAR School · 2026.2
 Aluno: Eduardo de Souza Cavalcanti Junior
 
+> A **Atividade individual 2 (Mensageria)** está na pasta [`mensageria/`](mensageria/README.md).
+
 Função serverless que gera a **guia de transporte** de uma requisição de bolsas de sangue do Rota
 Vital. A função é acionada de dois jeitos: por um **evento** no formato do API Gateway
 (`sam local invoke`) e por **HTTP** (`POST /guias` com `sam local start-api`). Com ela observei o
